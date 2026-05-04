@@ -1,0 +1,25 @@
+# 个人数据（包含简历素材，不应公开）
+contributions/
+
+# 本地工作区（包含 fork 的仓库）
+workspace/
+
+# 维护计划与进度（个人思考存档）
+plans/
+
+# 仓库画像（包含用户个人策略和叙事）
+profiles/*
+!profiles/_template/
+
+# 环境配置（可能包含 API keys）
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
